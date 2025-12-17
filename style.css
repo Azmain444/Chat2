@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  background: linear-gradient(135deg, #020024, #090979, #00d4ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.card {
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 12px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hidden { display: none; }
+
+input, button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+  background: #00d4ff;
+}
+
+button:disabled {
+  opacity: 0.6;
+}
+
+#messages {
+  height: 200px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.me {
+  align-self: flex-end;
+  background: #00d4ff;
+  color: #000;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.other {
+  align-self: flex-start;
+  background: #fff;
+  color: #000;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.send {
+  display: flex;
+  gap: 6px;
+}

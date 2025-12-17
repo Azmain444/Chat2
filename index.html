@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card" id="setup">
+    <h3>Set Username</h3>
+    <input id="username" placeholder="unique username" />
+    <button id="enterBtn" disabled>Loading...</button>
+  </div>
+
+  <div class="card hidden" id="app">
+    <input id="search" placeholder="search username" />
+    <button id="searchBtn">Search</button>
+    <div id="results"></div>
+
+    <div id="chat" class="hidden">
+      <div id="messages"></div>
+      <div class="send">
+        <input id="msg" placeholder="type message" />
+        <button class="emoji">😀</button>
+        <button class="emoji">❤️</button>
+        <button class="emoji">😂</button>
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
